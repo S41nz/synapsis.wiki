@@ -1,4 +1,4 @@
-# Synapsis initiative
+# Synapsis Initiative
 
 ## Roadmap for 2016
 
